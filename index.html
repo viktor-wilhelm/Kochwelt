@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="img/logo_small.ico" type="image/x-icon">
+</head>
+
+<body onload="includeHTML()">
+  <div class="overflow-hidden">
+    <header w3-include-html="templates/header.html"></header>
+
+    <section class="aot">
+    <div class="aot-img"></div>
+    <div class="headline-container"></div>
+    <div class="second-container">
+      <div> <a href="recipe_lasagna.html"><img src="./img/lasagna.jpg"></a></div>
+      <div class="second-container-text">
+        <h1><a href="recipe_lasagna.html">Lasagne Bolognese</a></h1>
+        <p class="second-container-p">
+          Saftige Lasagne Bolognese, geschichtet mit Liebe und gewürzt mit italienischem Zauber –
+          ein Gedicht aus Nudeln, Hackfleisch und cremiger Bechamelsauce, das Gaumen verzaubert. Guten Appetit!
+        </p>
+        <button class="button">
+          <a href="recipe_lasagna.html">Rezept öffnen</a>
+        </button>
+      </div>
+    </div>
+
+    <div class="lust-auf-was-neues">
+      <h2>Lust auf was Neues?</h2>
+      <div class="lust-auf-was-neues-container">
+        <div class="lust-auf-was-neues-img">
+          <a href="rezept_kürbissuppe.html"><img class="image" src="./img/kürbissuppe.jpg" /></a>
+          <a href="rezept_kürbissuppe.html" class="link-recipe">Kürbissuppe</a>
+        </div>
+        <div class="lust-auf-was-neues-img">
+          <a href="recipe_schaschlik.html"><img class="image" src="./img/schaschlik.jpg" /></a>
+          <a href="recipe_schaschlik.html" class="link-recipe">Russischer Schaschlik</a>
+        </div>
+        <div class="lust-auf-was-neues-img">
+          <a href="recipe_pasta_FP.html"><img class="image" src="./img/garnelen-pasta.jpeg" /></a>
+          <a href="recipe_pasta_FP.html" class="link-recipe">Pasta mit Garnelen</a>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <section class="pfanne-vs-wok">
+    <h2><a href="./extra-content.html">Pfanne vs. Wok - Was ist besser?</a></h2>
+    <div class="pfanne-vs-wok-container">
+      <p>
+        In der kulinarischen Welt stehen Pfannen und Woks als unverzichtbare Helden, doch ihre Einsatzgebiete und
+        Designs könnten unterschiedlicher nicht sein. Lass uns einen genaueren Blick auf diese beiden Küchenutensilien
+        werfen und herausfinden, welches die Herzen von Hobbyköchen und Profis gleichermaßen erobert.
+      </p>
+      <a href="./extra-content.html" class="link-recipe"><img class="image" src="./img/wok.jpg" /></a>
+    </div>
+    </section>
+
+    <footer w3-include-html="templates/footer.html"></footer>
+  </div>
+</body>
+
+</html>

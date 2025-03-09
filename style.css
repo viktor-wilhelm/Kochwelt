@@ -1,0 +1,983 @@
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding-top: 16px;
+    font-family: 'Raleway', sans-serif;
+    position: relative;
+}
+
+/* raleway-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/raleway-v29-latin-300.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-300italic - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: italic;
+    font-weight: 300;
+    src: url('../fonts/raleway-v29-latin-300italic.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/raleway-v29-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-500 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/raleway-v29-latin-500.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-500italic - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: italic;
+    font-weight: 500;
+    src: url('../fonts/raleway-v29-latin-500italic.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-600 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/raleway-v29-latin-600.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-600italic - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: italic;
+    font-weight: 600;
+    src: url('../fonts/raleway-v29-latin-600italic.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-800 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 800;
+    src: url('../fonts/raleway-v29-latin-800.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* raleway-800italic - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Raleway';
+    font-style: italic;
+    font-weight: 800;
+    src: url('../fonts/raleway-v29-latin-800italic.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 160px;
+    padding-right: 160px;
+    border-bottom: rgb(230, 230, 230);
+    box-shadow: 0px 4px 8px rgb(230, 230, 230);
+}
+
+.d-none a {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 16px;
+
+}
+
+.d-none {
+    display: none;
+    z-index: 999;
+}
+
+.header-logo {
+    width: 160px;
+}
+
+.menu-bar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 16px;
+    padding-bottom: 8px;
+    border-bottom: solid 4px rgba(0, 0, 0, 0);
+}
+
+.link:hover {
+    color: #008001;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 16px;
+    padding-bottom: 8px;
+    border-bottom: solid 4px #008001;
+    cursor: pointer;
+}
+
+.second-container {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 56px;
+    padding-bottom: 56px;
+    padding-left: 160px;
+    padding-right: 160px;
+}
+
+.second-container img {
+    width: 400px;
+    border-radius: 8px;
+}
+
+.second-container-text {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    padding-left: 32px;
+}
+
+.second-container-p {
+    align-items: flex-end;
+    /*vertikale Abstände dynamisch gestalten*/
+}
+
+h1 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-weight: 600;
+}
+
+h1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lust-auf-was-neues {
+    padding-left: 160px;
+    padding-right: 160px;
+    padding-top: 24px;
+    padding-bottom: 56px;
+    background-color: #efefef;
+}
+
+
+
+h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    font-weight: 600;
+}
+
+h2 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lust-auf-was-neues-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lust-auf-was-neues-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.link-recipe {
+    padding-top: 4px;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.link-recipe:hover {
+    color: #008001;
+    text-decoration: underline;
+}
+
+.button {
+    background-color: #008001;
+    color: white;
+    border: none;
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: #10ca10;
+}
+
+.button a:hover {
+    cursor: pointer;
+    background-color: #10ca10;
+}
+
+.button a {
+    text-decoration: none;
+    color: white;
+}
+
+.image {
+    width: 200px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.pfanne-vs-wok {
+    padding-left: 160px;
+    padding-right: 160px;
+    padding-top: 32px;
+    padding-bottom: 80px;
+}
+
+.pfanne-vs-wok-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 32px;
+}
+
+.footer {
+    background-color: #403b3b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 160px;
+    padding-left: 160px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.footer-logo {
+    filter: invert(1);
+    height: 100px;
+    justify-content: center;
+}
+
+.footer-logo:hover {
+    filter: drop-shadow(4px 4px 4px #dfe4df);
+}
+
+.footer-icon {
+    height: 32px;
+    padding-left: 8px;
+}
+
+.footer-icon:hover {
+    filter: invert(1) drop-shadow(4px 4px 4px #dfe4df);
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: white;
+    padding-bottom: 8px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    color: #008001;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.line {
+    height: 100px;
+    width: 2px;
+    background-color: white;
+}
+
+.schaschlik_hedline {
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 160px;
+
+}
+
+.schaschlik_img {
+    height: 160px;
+    width: 100vw;
+    border-radius: 12px;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+
+}
+
+/* Style contact form*/
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin: 56px 160px;
+    padding: 80px 80px;
+    background-color: #EFEFEF;
+    overflow: hidden;
+}
+
+.contact-form p {
+    font-size: 10px;
+}
+
+.contact-checkbox {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    font-size: 10px;
+}
+
+input {
+    font-family: 'Raleway', sans-serif;
+}
+
+.person-data {
+    padding-top: 32px;
+    display: flex;
+    flex-direction: column;
+    border-width: 0px;
+    padding-bottom: 8px;
+    border-color: white;
+    border-width: 0px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.textarea-contact {
+
+    max-height: 320px;
+    min-height: 320px;
+    font-family: 'Raleway', sans-serif;
+    padding-left: 8px;
+    padding-top: 8px;
+    margin: 0px;
+    resize: none;
+    max-width: 100%;
+}
+
+.person-data-padding {
+    padding: 8px;
+    margin-bottom: 4px;
+    border-radius: 4px;
+    border-style: hidden;
+}
+
+.datasecurity-checkbox {
+    display: flex;
+    align-items: center;
+}
+
+.newsletter-checkbox {
+    display: flex;
+    align-items: center;
+}
+
+/* Style contact form-END*/
+
+/* style send_mail*/
+
+.sended-email-container {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sended-email-popup {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sended-email-popup a {
+    text-decoration: none;
+    color: #008001;
+    font-size: 16px;
+}
+
+.sended-email-popup a:hover {
+    font-weight: bold;
+    text-decoration: none;
+    color: #008001;
+    font-size: 16px;
+    text-decoration: underline;
+}
+
+.sended-email-image-container {
+    display: flex;
+    justify-content: center;
+}
+
+.sended-email-img {
+    width: 600px;
+    border-radius: 8px;
+}
+
+
+/*style send_mail-END*/
+
+/* Recept des Tages Seite */
+
+
+.bodyRecipe {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    padding-left: 160px;
+    padding-right: 160px;
+    font-weight: 200;
+}
+
+.h2-recipe {
+    font-weight: 500;
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 56px;
+}
+
+.titleImg {
+    object-fit: cover;
+    height: 150px;
+    border-radius: 8px;
+    width: -webkit-fill-available;
+}
+
+.info-box {
+    display: flex;
+    gap: 16px;
+    padding-top: 24px;
+    padding-bottom: 56px;
+    border-bottom: 2px solid #EFEFEF;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px;
+    background-color: #EFEFEF;
+    border-radius: 8px;
+}
+
+.info-p {
+    margin: 0px;
+}
+
+/* Rezept Angaben & Rechner */
+
+.inputContainer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0px;
+}
+
+.inputButton {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    border-radius: 8px;
+}
+
+.input {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-style: solid;
+    border-color: #EFEFEF;
+    border-radius: 8px 0px 0px 8px
+}
+
+.input:focus {
+    outline: none;
+}
+
+.table-width {
+    width: 100%;
+}
+
+.tr-setting {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    border-radius: 8px;
+    padding-left: 16px;
+    gap: 8px;
+    height: 48px;
+}
+
+.tr-bg {
+    background-color: #EFEFEF;
+}
+
+.align-info {
+    display: flex;
+    gap: 8px;
+}
+
+.manual {
+    margin: 32px 0px;
+}
+
+.profil-section {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 80px;
+}
+
+.profil-img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+.name {
+    font-size: 24px;
+}
+
+@media (max-width: 900px) {
+    .bodyRecipe {
+        padding-left: 96px;
+        padding-right: 96px;
+    }
+}
+
+@media (max-width: 580px) {
+    .bodyRecipe {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .inputContainer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .align-info {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: fit-content;
+    }
+}
+
+/* style extra-content*/
+
+.padding-extra-content {
+    padding: 56px 160px;
+    padding-top: 0px;
+}
+
+.img-extra-content {
+    background-image: url('./img/wok.jpg');
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    margin: 56px 160px;
+    border-radius: 20px;
+}
+
+.h1-extra-content {
+    display: flex;
+    justify-content: center;
+    padding-top: 0px;
+}
+
+/* style extra-content-END*/
+
+.mobile-menu {
+    position: absolute;
+    right: 16px;
+    width: 32px;
+    top: 16px;
+    cursor: pointer;
+
+}
+
+.overlay {
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 100vh;
+    border-left: 1px solid black;
+    background-color: white;
+
+}
+
+/* Break point 1*/
+@media (max-width:992px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .header {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .second-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .lust-auf-was-neues {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .pfanne-vs-wok {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .footer {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+}
+
+/* iPad Mini Break point 2*/
+@media (max-width: 700px) {
+    .d-none {
+        display: flex;
+    }
+
+    .link {
+        display: none;
+    }
+
+    .second-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        margin-top: 24px;
+    }
+
+    .second-container-text {
+        align-items: center;
+    }
+
+    .lust-auf-was-neues-container {
+        flex-direction: column;
+    }
+
+    .link-recipe {
+        padding-bottom: 32px;
+
+    }
+
+    .pfanne-vs-wok-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-form {
+
+        margin: 56px 0px;
+    }
+
+    .sended-email-img {
+
+        width: 280px;
+    }
+
+
+    .padding-extra-content {
+        padding: 0px 24px;
+    }
+
+    .img-extra-content {
+        margin: 24px;
+    }
+}
+
+/* Break point 3*/
+@media (max-width:456px) {
+    .second-container img {
+        width: 250px;
+    }
+
+    .second-container-text {
+        padding: 0;
+    }
+
+    .footer {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .footer-logo {
+        height: 56px;
+        padding-right: 8px;
+    }
+
+    .footer-links {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .footer-icon {
+        height: 24px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .second-container-p {
+        font-size: 12px;
+    }
+
+    p {
+        font-size: 12px;
+    }
+
+    .sended-email-popup {
+        margin: 8px;
+    }
+
+}
+
+/* Datenschutz */
+
+.datenschutz {
+    padding-top: 56px;
+    padding-bottom: 56px;
+    padding-left: 160px;
+    padding-right: 160px;
+}
+
+h4 {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 24px;
+    color: #008001;
+}
+
+h5 {
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+h6 {
+    margin-bottom: 0;
+    margin-top: 16px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.datenschutz-link {
+    text-decoration: none;
+    color: #008001;
+}
+
+.datenschutz-link:hover {
+    text-decoration: underline;
+}
+
+@media(max-width:1000px) {
+    .datenschutz {
+        padding-left: 96px;
+        padding-right: 96px;
+    }
+}
+
+@media(max-width:700px) {
+    .datenschutz {
+        padding-left: 64px;
+        padding-right: 64px;
+        font-size: 12px;
+    }
+
+    h4 {
+        font-weight: 600;
+        font-size: 20px;
+    }
+
+    h5 {
+        font-size: 18px;
+    }
+
+    h6 {
+        font-size: 16px;
+    }
+
+    a {
+        word-wrap: break-word;
+    }
+
+}
+
+@media(max-width:576px) {
+    .datenschutz {
+        padding-left: 8px;
+        padding-right: 8px;
+        padding-bottom: 8px;
+        font-size: 12px;
+    }
+}
+
+
+/* Impressum */
+
+.impressum {
+    padding: 56px 160px;
+    display: flex;
+    flex-direction: column;
+}
+
+@media(max-width:1000px) {
+    .impressum {
+        padding: 56px 96px;
+    }
+}
+
+@media (max-width: 700px) {
+    .impressum {
+        padding: 56px 56px;
+    }
+
+    h4 {
+        font-weight: 600;
+        font-size: 20px;
+    }
+
+    h5 {
+        font-size: 18px;
+    }
+}
+
+@media(max-width:576px) {
+    .impressum {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
+
+.menu {
+    position: absolute;
+    width: 50px;
+    right: 16px;
+    top: 16px;
+    cursor: pointer;
+}
+
+.overlay-menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 100vh;
+    width: 200px;
+    border-left: 1px solid black;
+    transform: translateX(401px);
+    transition: all 225ms ease-in-out;
+    box-shadow: -4px 4px 8px rgb(230, 230, 230);
+    border: 0;
+
+}
+
+.overlay-menu a {
+    padding-top: 24px;
+    padding-left: 24px;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+
+.overlay-menu a:hover {
+    color: #008001;
+    text-decoration: underline;
+}
+
+.show-overlay-menu {
+    transform: translateX(0px);
+}
+
+.close-button {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: #008001;
+    color: white;
+    border: 0;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.close-button:hover {
+    background-color: #10ca10;
+}
