@@ -161,21 +161,33 @@ function newresult3() {
 
 function sendMail(event) {
   event.preventDefault();
-  const data = new FormData(event.target);
+  showFormStatus("");
 
-  fetch("https://formspree.io/f/mrgwroqj", {
+  fetch("https://formspree.io/f/mrpkyron", {
     method: "POST",
     body: new FormData(event.target),
     headers: {
       Accept: "application/json",
     },
   })
-    .then(() => {
-      window.location.href = "./send_mail.html";
-    })
-    .catch((error) => {
-      console.log(error);
-    });
+    .then(handleSendResponse)
+    .catch(handleSendError);
+}
+
+function handleSendResponse(response) {
+  if (response.ok) {
+    window.location.href = "./send_mail.html";
+  } else {
+    showFormStatus("Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.");
+  }
+}
+
+function handleSendError() {
+  showFormStatus("Keine Verbindung zum Server. Bitte prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.");
+}
+
+function showFormStatus(message) {
+  document.getElementById("form-status").textContent = message;
 }
 
 /* script-mobile-menu*/
