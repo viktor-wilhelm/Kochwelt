@@ -163,7 +163,7 @@ function sendMail(event) {
   event.preventDefault();
   const data = new FormData(event.target);
 
-  fetch("https://formspree.io/f/mrgwroqj", {
+  fetch("https://formspree.io/f/mrpkyron", {
     method: "POST",
     body: new FormData(event.target),
     headers: {
